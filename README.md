@@ -423,7 +423,7 @@ Slows down `pre-commit` due to link visitation.
 
 </td><td>
 
-Yes, `>=0.19.15`
+Yes, `>=0.34.0`
 
 </td><td>
 
