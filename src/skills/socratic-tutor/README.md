@@ -27,17 +27,12 @@ skillshare sync -g
    ```text
    Course folder: <course folder or the current working directory>
 
-   In the course folder, find the lecture notes and the past exams,
-   using file and folder names.
-   If you can't tell whether a file is lecture notes, a past exam, or practice problems,
-   ask me.
-   From the past exams, list the terms and results I need to know,
-   and for each theorem say which I need:
-   the statement, how to apply the theorem, or the full proof.
-   For material no past exam covers,
-   judge what's tested from the recitations and problem sets.
-   Show me the list and revise the list as I send changes,
-   until I say the list is final.
+   In the course folder, find the lecture notes and past exams by file and folder names.
+   If you can't tell whether a file is notes, a past exam, or practice problems, ask me.
+   From the past exams, list the terms and results I need to know.
+   For each theorem, say which I need: the statement, an application, or the full proof.
+   If no past exam covers some material, judge from the recitations and problem sets.
+   Show me the list and revise the list with my changes until I say the list is final.
    Then tutor me on the final list, mixing concept checks with exam-style problems.
    ```
 
