@@ -19,11 +19,6 @@
       allowedVersions: "<3.15",
     },
     {
-      // TODO: remove after https://github.com/jackdewinter/pymarkdown/issues/1751
-      matchPackageNames: ["jackdewinter/pymarkdown"],
-      allowedVersions: "<0.9.41",
-    },
-    {
       matchUpdateTypes: ["lockFileMaintenance"],
       automerge: true,
     },
