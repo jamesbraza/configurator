@@ -328,6 +328,7 @@ plugins.line-length.tables = false
 plugins.no-duplicate-heading.siblings_only = true  # GitHub appends -X for duplicated headings
 plugins.no-emphasis-as-heading.enabled = false
 plugins.no-inline-html.enabled = false
+plugins.no-multiple-blanks.include_pragmas = true  # Prettier compatibility: allow blank lines around pragmas
 
 [tool.pytest]
 # Add the specified `OPTS` to the set of command line arguments as if they had

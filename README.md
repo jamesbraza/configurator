@@ -351,7 +351,7 @@ Markdown table of contents
 
 </td><td>
 
-Yes
+Yes, `>=0.9.43`
 
 </td><td>
 
@@ -362,6 +362,8 @@ Lint Markdown files
 `pre-commit` hook
 
 </td><td>
+
+Lower pin for a configuration option for `prettier` compatibility.
 
 This tool is a superset of the below `markdownlint-cli`,
 and on the same repos was seen to catch more errors.
