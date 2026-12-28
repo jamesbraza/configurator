@@ -1,6 +1,6 @@
 ---
 name: check-ruff-schema
-description: Diagnose why henryiii/validate-pyproject-schema-store rejects a pyproject.toml because of unknown Ruff rule codes.
+description: Diagnose why henryiii/validate-pyproject-schema-store rejects a pyproject.toml because of unknown Ruff rule codes. Use when the validate-pyproject hook fails on a Ruff rule code.
 ---
 
 # check-ruff-schema

@@ -425,11 +425,11 @@ Slows down `pre-commit` due to link visitation.
 
 </td><td>
 
-Yes, `>=0.34.0`
+Yes, `>=0.38.0`
 
 </td><td>
 
-Sync agent `SKILL.md` across CLI tools like Claude Code and Cursor
+Sync agent `SKILL.md` across CLI tools like Claude Code and Cursor, and lint them
 
 </td><td>
 
