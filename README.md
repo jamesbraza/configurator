@@ -1228,7 +1228,7 @@ This was taken from
 
 ### `.gitignore` Creation
 
-<!-- pyml disable-num-lines 3 line-length -->
+<!-- pyml disable-num-lines 4 line-length -->
 
 ```bash
 curl -s \

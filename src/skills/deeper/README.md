@@ -41,13 +41,9 @@ You don't need to start a new conversation.
 
 Other skills that incorporate the prompt from the linked article:
 
-<!-- pyml disable line-length -->
-
 | Skill                                                                                                                                                     | Differences from original prompt                                                                   | Non-frontmatter word changes |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------- |
 | [`davidondrej/skills` `better-prompt`](https://github.com/davidondrej/skills/blob/ad5bedde50a6e92229d04938c4af263755a1c36e/skills/better-prompt/SKILL.md) | None, it keeps the original single paragraph instead of a numbered list.                           | +0/-0                        |
 | [`cursor/plugins` pstack `sharpen`](https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/sharpen/SKILL.md)       | The prompt, plus its own paragraph on prototyping choices an experiment can settle.                | +41/-0                       |
 | [`DannyMac180/skills` `be-ambitious`](https://github.com/DannyMac180/skills/blob/a4e95dddae3015971397c61923175950a9fa2f76/be-ambitious/SKILL.md)          | The prompt, plus its own examples of expert moves and a list of trigger phrases.                   | +388/-0                      |
 | [`robonuggets/be-ambitious`](https://github.com/robonuggets/be-ambitious/blob/dc116a3ebd8cf772e4d0930626f67369bd60399d/SKILL.md)                          | Altitude, Depth, and Range as agent steps, plus its own rules, a worked example, and paraphrasing. | +1679/-0                     |
-
-<!-- pyml enable line-length -->
