@@ -48,3 +48,5 @@ jobs:
             exit 1
           fi
           echo "Mirrors are in sync."
+      - name: Lint skills
+        run: skillshare analyze --project --fail-on warning --no-tui
