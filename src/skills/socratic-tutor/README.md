@@ -56,8 +56,6 @@ To carry progress from one study session to the next, either:
 
 Other adaptations of Jane Street's skill:
 
-<!-- pyml disable line-length -->
-
 | Skill                                                                                                                                                                 | Differences from Jane Street's skill                                                                                         | Non-frontmatter word changes |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
 | [`nigeltheyounger/agent_skills`](https://github.com/nigeltheyounger/agent_skills/blob/296dcc7cddecb51c20eb8d746af939fa043a8ff8/skills/socratic-tutor/SKILL.md)        | Asks for a prediction with a confidence tag before teaching new material.                                                    | +154/-37                     |
@@ -65,5 +63,3 @@ Other adaptations of Jane Street's skill:
 | [`djsydney04/tutor`](https://github.com/djsydney04/tutor/blob/7c9e95facd63d90bbc48b24709283971b0aeec12/socratic-tutor/SKILL.md)                                       | Explains as soon as the learner is stuck, instead of withholding answers.                                                    | +519/-120                    |
 | [`pikaOne1138/janestreet_agent_skills`](https://github.com/pikaOne1138/janestreet_agent_skills/blob/515de6eacdf3598fddcd734b2f6c7f2cd9e7aff4/socratic-tutor/SKILL.md) | Asks the learner's goals first, prefers university curricula and textbooks as sources, and makes review cards from mistakes. | +1021/-30                    |
 | [`derwells/skills` `learn`](https://github.com/derwells/skills/blob/e6b0aafc106f88022c938b1e5081a748da0306cd/skills/learn/SKILL.md)                                   | Saved courses researched from syllabi and textbooks, plus question-writing references.                                       | +1255/-148                   |
-
-<!-- pyml enable line-length -->
