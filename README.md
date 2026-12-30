@@ -241,6 +241,29 @@ to sort entries by citation key
 and warn on entries sharing a citation key.
 
 </td></tr>
+<tr><td>
+
+[`exiftool`](https://github.com/exiftool/exiftool)
+([docs](https://exiftool.org/))
+
+</td><td>
+
+No
+
+</td><td>
+
+Stripping image metadata (e.g. GPS coordinates)
+
+</td><td>
+
+`pre-commit` hook
+
+</td><td>
+
+Strip image metadata (besides orientation and color) by specifying
+`args: [-all=, -tagsfromfile, "@", -orientation, -colorspacetags, -overwrite_original]`.
+
+</td></tr>
 </table>
 
 ### Linters
