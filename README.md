@@ -32,12 +32,12 @@ Aspirations of this repository:
 
 - [Non-Python Tool Integrations](#non-python-tool-integrations)
   - [Git Hooks](#git-hooks)
-  - [Autoformatters](#autoformatters)
+  - [Autofixers](#autofixers)
   - [Linters](#linters)
   - [Markdown](#markdown)
   - [AI Engineering](#ai-engineering)
 - [Python Tool Integrations](#python-tool-integrations)
-  - [Autoformatters](#autoformatters-1)
+  - [Autofixers](#autofixers-1)
   - [Testing](#testing)
   - [Linters](#linters-1)
   - [Type Checking](#type-checking)
@@ -112,7 +112,7 @@ Backwards compatible with `pre-commit` for easy migration.
 </td></tr>
 </table>
 
-### Autoformatters
+### Autofixers
 
 <table>
 <tr><th>Tool</th><th>Used Here?</th><th>Description</th><th>Invocation</th><th>Notes</th></tr>
@@ -239,6 +239,29 @@ Have the hook opt into
 `args: [--sort=key, --duplicates=key]`
 to sort entries by citation key
 and warn on entries sharing a citation key.
+
+</td></tr>
+<tr><td>
+
+[`exiftool`](https://github.com/exiftool/exiftool)
+([docs](https://exiftool.org/))
+
+</td><td>
+
+No
+
+</td><td>
+
+Stripping image metadata (e.g. GPS coordinates)
+
+</td><td>
+
+`pre-commit` hook
+
+</td><td>
+
+Strip image metadata (besides orientation and color) by specifying
+`args: [-all=, -tagsfromfile, "@", -orientation, -colorspacetags, -overwrite_original]`.
 
 </td></tr>
 </table>
@@ -447,7 +470,7 @@ for how to use `skillshare`'s CLI.
 
 ## Python Tool Integrations
 
-### Autoformatters
+### Autofixers
 
 <table>
 <tr><th>Tool</th><th>Used Here?</th><th>Description</th><th>Invocation</th><th>Notes</th></tr>
